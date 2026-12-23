@@ -624,7 +624,7 @@
     </div>
     <p>For SMSMTY eyes only...</p>
     <input type="text" id="pass-input" autocomplete="off" placeholder="••••">
-<button class="unlock-btn" type="button" onclick="(async()=>{const v=document.getElementById('pass-input').value.trim().toLowerCase();const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));const hex=Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,'0')).join('');if(hex==='e34e5b0a7a06a50427e51665c99f7d5b8a6ff77370c884a493f58e3545357014'){document.getElementById('lock-screen').classList.add('hidden');document.getElementById('question-screen').classList.remove('hidden');}else{alert('Wrong key ya smsmty 💕');document.getElementById('pass-input').focus();}})()">Unlock</button>
+<button class="unlock-btn" type="button" onclick="const v=document.getElementById('pass-input').value.trim().toLowerCase().replace(/\s+/g,' ');if(v==='i love you'){document.querySelector('main:not(#question-screen)')?.classList.add('hidden');document.getElementById('question-screen')?.classList.remove('hidden');}else{document.getElementById('pass-input').value='';alert('Wrong password, smsmty 💕');}">Unlock</button>
   </main>
 
   <main class="frame hidden" id="question-screen">
