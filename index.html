@@ -624,7 +624,7 @@
     </div>
     <p>For SMSMTY eyes only...</p>
     <input type="text" id="pass-input" autocomplete="off" placeholder="••••">
-    <button class="unlock-btn" type="button" onclick="verify()">Unlock</button>
+  <button class="unlock-btn" type="button" onclick="document.getElementById('lock-screen').classList.add('hidden'); document.getElementById('question-screen').classList.remove('hidden');">Unlock</button>
   </main>
 
   <main class="frame hidden" id="question-screen">
