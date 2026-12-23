@@ -624,7 +624,7 @@
     </div>
     <p>For SMSMTY eyes only...</p>
     <input type="text" id="pass-input" autocomplete="off" placeholder="••••">
-  <button class="unlock-btn" type="button" onclick="document.getElementById('lock-screen').classList.add('hidden'); document.getElementById('question-screen').classList.remove('hidden');">Unlock</button>
+<button class="unlock-btn" type="button" onclick="const v = document.getElementById('pass-input').value.trim().toLowerCase(); if (v === 'i love you') { document.getElementById('lock-screen').classList.add('hidden'); document.getElementById('question-screen').classList.remove('hidden'); } else { alert('Wrong key ya smsmty 💕'); document.getElementById('pass-input').focus(); }">Unlock</button>
   </main>
 
   <main class="frame hidden" id="question-screen">
